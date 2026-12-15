@@ -6,6 +6,7 @@ differenziali e cremagliere. Profilo a **evolvente esatto**, foro albero tondo o
 grani, sedi per cuscinetti, anteprima con barra di avanzamento.
 
 Autore: Nervino666 · Licenza: [Apache 2.0](LICENSE) · Compatibile con **Rhino 8 e 9** per Windows.
+Esiste anche la versione per SolidCraft: [GearRack-SolidCraft](https://github.com/Nervino666/GearRack-SolidCraft).
 
 ![Coppia di ingranaggi diritti (schema)](immagini/gearrack-diritto.png)
 
