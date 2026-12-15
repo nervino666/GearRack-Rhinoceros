@@ -13,10 +13,8 @@ Autore: Nervino666 · Licenza: [Apache 2.0](LICENSE) · Compatibile con **Rhino 
 |---|---|
 | ![Schema del riduttore planetario](immagini/gearrack-planetario.png) | ![Schema di cremagliera e pignone](immagini/gearrack-cremagliera.png) |
 
-*Le tre figure sono schemi 2D disegnati con lo stesso profilo a evolvente del plug-in, per mostrare
-cosa si ottiene. Sotto, uno screenshot di Rhino con un planetario completo.*
-
-![Planetario in Rhino: portatreno sopra i pianeti, con i perni](immagini/gearrack-portatreno-rhino.png)
+*Le figure di questa pagina sono schemi 2D disegnati con lo stesso profilo a evolvente del plug-in,
+per mostrare cosa si ottiene in ogni scheda.*
 
 ---
 
@@ -73,10 +71,24 @@ Apri Rhino. Sono disponibili:
 - i comandi **`GearRack`** e **`Ingranaggio`** (scrivili nella riga di comando di Rhino);
 - il menu e la barra degli strumenti **GearRack**.
 
-### Aggiornare
+### Aggiornamento online
 
-Scarica la nuova versione dalla pagina **Releases** e ripeti l'installazione (sempre con il tasto
-destro › **Esegui come amministratore**): le versioni precedenti vengono rimosse da sole.
+GearRack ti **avvisa quando c'è una nuova versione**:
+
+- **Controllo automatico:** una volta al giorno, all'avvio del comando, GearRack controlla se qui è
+  stata pubblicata una versione più recente. Se c'è, compare un avviso "nuovo aggiornamento" che
+  chiede se installarla. Senza connessione il controllo viene saltato in silenzio.
+- **Controllo manuale:** il pulsante **Aggiorna** nella finestra di GearRack fa lo stesso controllo
+  subito.
+
+Se accetti, GearRack scarica il pacchetto `.yak` dell'ultima release, lo installa con Yak e riapre
+la finestra con la nuova versione, senza chiudere Rhino. Il controllo legge solo la pagina pubblica
+delle release di questo progetto (`api.github.com/repos/Nervino666/GearRack/releases/latest`) e non
+invia dati personali.
+
+Se l'aggiornamento online non riesce, scarica la nuova versione dalla pagina **Releases** e ripeti
+l'installazione con il file `.bat` (sempre con il tasto destro › **Esegui come amministratore**): le
+versioni precedenti vengono rimosse da sole.
 
 ### Disinstallare
 
@@ -118,6 +130,16 @@ colpo d'occhio cosa hai cambiato.
 | **Vite senza fine** | Vite (1-4 principi, destra o sinistra) e ruota elicoidale; albero integrato con foro motore a D. Mostra rapporto, velocità di uscita e continuità dell'ingranamento. |
 | **Differenziale** | Planetari, satelliti, perno a croce, contenitore in due metà con flangia e viti, e corona d'ingresso con il suo pignone (denti diritti, elicoidali, a spina di pesce, conica, oppure puleggia per cinghia dentata). |
 | **Cremagliera** | Cremagliera semplice o doppia, con uno o due pignoni in presa. |
+
+| Elicoidale (singola, sinistra, doppia a V) | Corona interna e pignone |
+|---|---|
+| ![Eliche destra, sinistra e doppia a V](immagini/gearrack-elicoidale.png) | ![Corona interna con il pignone](immagini/gearrack-interno.png) |
+
+| Coppia conica | Vite senza fine e ruota |
+|---|---|
+| ![Coppia conica in sezione](immagini/gearrack-conico.png) | ![Vite senza fine e ruota](immagini/gearrack-vite.png) |
+
+![Differenziale a ingranaggi conici in sezione](immagini/gearrack-differenziale.png)
 
 In ogni pezzo, dove ha senso, puoi avere:
 
