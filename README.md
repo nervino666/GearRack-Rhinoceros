@@ -123,7 +123,7 @@ colpo d'occhio cosa hai cambiato.
 
 | Scheda | Cosa crea |
 |---|---|
-| **Diritto** | Ingranaggio a denti diritti; anche **a gradini** (una seconda ruota sopra la prima, in un solo pezzo). |
+| **Diritto** | Ingranaggio a denti diritti; anche **a gradini** (una seconda ruota sopra la prima, in un solo pezzo) e con **ruota accoppiata** in presa (pezzo separato, interasse e fase calcolati). |
 | **Elicoidale** | Elica singola o **doppia a V** (spina di pesce), destra o sinistra, con l'eventuale ruota accoppiata in presa. |
 | **Interno** | Corona a dentatura interna (con fondello se indichi un foro) e il pignone coniugato in presa. |
 | **Conico** | Coppia conica con qualsiasi angolo tra gli assi, anche a spirale o a spina di pesce; pignone e ruota con foro, mozzo e grani propri. |
