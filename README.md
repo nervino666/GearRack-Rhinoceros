@@ -84,7 +84,7 @@ GearRack ti **avvisa quando c'è una nuova versione**:
 
 Se accetti, GearRack scarica il pacchetto `.yak` dell'ultima release, lo installa con Yak e riapre
 la finestra con la nuova versione, senza chiudere Rhino. Il controllo legge solo la pagina pubblica
-delle release di questo progetto (`api.github.com/repos/Nervino666/GearRack/releases/latest`) e non
+delle release di questo progetto (`api.github.com/repos/Nervino666/GearRack-Rhinoceros/releases/latest`) e non
 invia dati personali.
 
 Se l'aggiornamento online non riesce, scarica la nuova versione dalla pagina **Releases** e ripeti
